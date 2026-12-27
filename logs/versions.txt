@@ -1,0 +1,8 @@
+Linux 6.18.44-fc-v5796
+git version 2.43.0
+uv 0.11.32 (x86_64-unknown-linux-gnu)
+cpython-3.12.13-linux-x86_64-gnu                  <download available>
+agents-cli, version 1.19.0
+ollama version is 0.40.26
+qwen3.5:4b    d8b0f5e9760c    3.3 GB    2 seconds ago    
+.gitignore:1:.env	.env
