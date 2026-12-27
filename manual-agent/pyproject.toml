@@ -1,0 +1,18 @@
+[project]
+name = "manual-agent"
+version = "1.0.0"
+description = "Мінімальний AI-агент без фреймворку: довідник кодів стану HTTP"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "httpx2>=2.18.2",
+    "python-dotenv>=1.2.5",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
